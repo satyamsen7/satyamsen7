@@ -32,9 +32,9 @@ export async function buildStackCard({ config }, theme) {
     const cx = x + tileW / 2;
     const cy = y + tileH / 2 - 10;
 
-    const iconSize = 34;
+    const iconSize = 40;
     const iconMarkup = item.icon.fallback
-      ? fallbackIconMarkup(cx, cy, iconSize / 2, theme.squares[3])
+      ? fallbackIconMarkup(cx, cy, iconSize / 2, theme.squares[3], item.icon.shape)
       : `<path d="${item.icon.path}" fill="${item.icon.color}" transform="translate(${cx - iconSize / 2},${cy - iconSize / 2}) scale(${iconSize / 24})"/>`;
 
     tiles += `<g class="sq st${i}" style="transform-origin:${cx}px ${cy}px">

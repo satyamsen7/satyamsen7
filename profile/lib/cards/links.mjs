@@ -25,7 +25,7 @@ export async function buildLinkCard({ config }, theme, key) {
   const iconSize = 32;
 
   const iconMarkup = icon.fallback
-    ? fallbackIconMarkup(cx, cy, iconSize / 2, theme.squares[3])
+    ? fallbackIconMarkup(cx, cy, iconSize / 2, theme.squares[3], icon.shape)
     : `<path d="${icon.path}" fill="${icon.color}" transform="translate(${cx - iconSize / 2},${cy - iconSize / 2}) scale(${iconSize / 24})"/>`;
 
   const dotsCount = 8;
