@@ -1,0 +1,42 @@
+{
+  "username": "satyamsen7",
+  "name": "Satyam",
+  "role": "Full stack developer building scalable, practical web apps",
+  "location": "Bhopal, M.P., India",
+  "photo": "profile/satyam.png",
+  "about": [
+    { "message": "Wiring up this animated-SVG profile README", "date": "2026-12-26" },
+    { "message": "Learning: Postgres performance tuning and RLS patterns", "date": "2026-12-22" },
+    { "message": "Shipped a MERN project with Cloudflare + Render deploy", "date": "2026-11-15" },
+    { "message": "Started coding, first lines in C and HTML", "date": "2024-01-01" }
+  ],
+  "aboutIsSample": true,
+  "stack": [
+    "javascript", "typescript", "react", "nodedotjs", "python", "php",
+    "mysql", "postgresql", "supabase", "django", "docker",
+    "amazonaws", "googlecloud", "cloudflare", "nginx", "git"
+  ],
+  "projects": [],
+  "links": {
+    "instagram": "https://instagram.com/satyam_sen_7",
+    "github": "https://github.com/satyamsen7",
+    "linkedin": "https://linkedin.com/in/satyamsen7",
+    "email": "mailto:satyamsen267@gmail.com"
+  },
+  "colors": {
+    "light": {
+      "bg": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "textSecondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "bg": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "textSecondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

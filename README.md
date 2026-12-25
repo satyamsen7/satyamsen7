@@ -1,19 +1,116 @@
-# 💫 About Me:
-Hi, I'm Satyam Sen 👋<br>A passionate Full Stack Developer and Computer Science Engineering (CSE) student who loves building real-world web applications and exploring new technologies.<br><br>🎓 Final Year B.Tech CSE Student<br>💻 Skilled in MERN Stack, PHP, MySQL, PostgreSQL<br>⚡ Focused on building scalable & practical solutions<br>🔐 Exploring Cybersecurity & Ethical Hacking<br>🌱 Always learning and improving every day
+<div align="center">
 
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
+    <img alt="Satyam — Full stack developer building scalable, practical web apps" src="profile/cards/header-light.svg" width="100%">
+  </picture>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/satyam_sen_7) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/satyamsen7) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:satyamsen267@gmail.com) 
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
+    <img alt="Satyam — about, as a git log" src="profile/cards/about-light.svg" width="100%">
+  </picture>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
+    <img alt="Satyam — tech stack" src="profile/cards/stack-light.svg" width="100%">
+  </picture>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=satyamsen7&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=satyamsen7&theme=github_dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=satyamsen7&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
+    <img alt="GitHub stats: commits, pull requests, issues, stars, repos" src="profile/cards/stats-light.svg" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
+    <img alt="Most-used languages" src="profile/cards/languages-light.svg" width="49%">
+  </picture>
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=satyamsen7&icon=0&color=0)](https://visitcount.itsvg.in)
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
+    <img alt="Contribution streak and yearly activity" src="profile/cards/streak-light.svg" width="100%">
+  </picture>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg">
+    <img alt="Projects" src="profile/cards/projects-heading-light.svg" width="100%">
+  </picture>
+
+<p>
+<a href="https://github.com/satyamsen7">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
+    <img alt="cinematic-portfolio project card" src="profile/cards/project-1-light.svg" width="49%">
+  </picture>
+</a>
+<a href="https://github.com/satyamsen7">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
+    <img alt="mern-commerce project card" src="profile/cards/project-2-light.svg" width="49%">
+  </picture>
+</a>
+</p>
+<p>
+<a href="https://github.com/satyamsen7">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
+    <img alt="pg-row-level-lab project card" src="profile/cards/project-3-light.svg" width="49%">
+  </picture>
+</a>
+<a href="https://github.com/satyamsen7">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
+    <img alt="cli-toolbox project card" src="profile/cards/project-4-light.svg" width="49%">
+  </picture>
+</a>
+</p>
+
+<p>
+<a href="https://github.com/satyamsen7">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg">
+    <img alt="GitHub profile link" src="profile/cards/link-github-light.svg" width="23%">
+  </picture>
+</a>
+<a href="https://instagram.com/satyam_sen_7">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-instagram-light.svg">
+    <img alt="Instagram link" src="profile/cards/link-instagram-light.svg" width="23%">
+  </picture>
+</a>
+<a href="https://linkedin.com/in/satyamsen7">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-linkedin-light.svg">
+    <img alt="LinkedIn link" src="profile/cards/link-linkedin-light.svg" width="23%">
+  </picture>
+</a>
+<a href="mailto:satyamsen267@gmail.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-email-light.svg">
+    <img alt="Email link" src="profile/cards/link-email-light.svg" width="23%">
+  </picture>
+</a>
+</p>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg">
+    <img alt="git push origin main — up to date" src="profile/cards/footer-light.svg" width="100%">
+  </picture>
+
+</div>

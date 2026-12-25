@@ -1,0 +1,20 @@
+{
+  "name": "satyamsen7-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Animated SVG-card GitHub profile README generator",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "npm run fetch && npm run render",
+    "preview": "node profile/preview.mjs",
+    "serve": "node profile/serve.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.2.8",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}
