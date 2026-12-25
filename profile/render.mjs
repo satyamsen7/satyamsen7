@@ -69,7 +69,7 @@ async function main() {
     await writeCard('streak', mode, await buildStreakCard(ctx, theme));
     await writeCard('projects-heading', mode, await buildProjectsHeadingCard(ctx, theme));
 
-    const repos = data.topRepos.slice(0, 4);
+    const repos = projects.slice(0, 4);
     for (let i = 0; i < repos.length; i += 1) {
       await writeCard(`project-${i + 1}`, mode, await buildProjectCard(ctx, theme, repos[i]));
     }
@@ -81,7 +81,7 @@ async function main() {
     await writeCard('footer', mode, await buildFooterCard(ctx, theme));
   }
 
-  await writeReadme(config, data);
+  await writeReadme(config, { ...data, topRepos: projects });
   console.log('Rendered all cards and README.md');
 }
 

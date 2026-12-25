@@ -44,34 +44,34 @@
   </picture>
 
 <p>
-<a href="https://github.com/satyamsen7/Crowdfunding-Platform">
+<a href="https://github.com/satyamsen7/Online_Course_Recommendation_System">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
-    <img alt="Crowdfunding-Platform project card" src="profile/cards/project-1-light.svg" width="49%">
+    <img alt="Online_Course_Recommendation_System project card" src="profile/cards/project-1-light.svg" width="49%">
   </picture>
 </a>
-<a href="https://github.com/satyamsen7/WishCraft_SMS">
+<a href="https://github.com/satyamsen7/Framefind">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
-    <img alt="WishCraft_SMS project card" src="profile/cards/project-2-light.svg" width="49%">
+    <img alt="Framefind project card" src="profile/cards/project-2-light.svg" width="49%">
   </picture>
 </a>
 </p>
 <p>
-<a href="https://github.com/satyamsen7/WishCraft_whatsapp">
+<a href="https://github.com/satyamsen7/contentflow-ai">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
-    <img alt="WishCraft_whatsapp project card" src="profile/cards/project-3-light.svg" width="49%">
+    <img alt="contentflow-ai project card" src="profile/cards/project-3-light.svg" width="49%">
   </picture>
 </a>
-<a href="https://github.com/satyamsen7/FREE-Email-Verifaction-By-OTP">
+<a href="https://github.com/satyamsen7/API-Fallback-Router-Go">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
-    <img alt="FREE-Email-Verifaction-By-OTP project card" src="profile/cards/project-4-light.svg" width="49%">
+    <img alt="API-Fallback-Router-Go project card" src="profile/cards/project-4-light.svg" width="49%">
   </picture>
 </a>
 </p>

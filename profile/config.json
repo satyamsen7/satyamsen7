@@ -5,18 +5,51 @@
   "location": "Bhopal, M.P., India",
   "photo": "profile/satyam.png",
   "about": [
-    { "message": "Wiring up this animated-SVG profile README", "date": "2026-12-26" },
-    { "message": "Learning: Postgres performance tuning and RLS patterns", "date": "2026-12-22" },
-    { "message": "Shipped a MERN project with Cloudflare + Render deploy", "date": "2026-11-15" },
-    { "message": "Started coding, first lines in C and HTML", "date": "2024-01-01" }
+    { "message": "Focusing on AI agents and AI automation", "date": "2026-12-26" },
+    { "message": "Learning: autonomous systems that run on their own", "date": "2026-12-25" },
+    { "message": "Shipped Online_Course_Recommendation_System", "date": "2026-12-22" },
+    { "message": "Started coding, GitHub account created", "date": "2024-03-21" }
   ],
-  "aboutIsSample": true,
+  "aboutIsSample": false,
   "stack": [
     "javascript", "typescript", "react", "nodedotjs", "python", "php",
     "mysql", "postgresql", "supabase", "django", "docker",
     "amazonaws", "googlecloud", "cloudflare", "nginx", "git"
   ],
-  "projects": [],
+  "projects": [
+    {
+      "name": "Online_Course_Recommendation_System",
+      "url": "https://github.com/satyamsen7/Online_Course_Recommendation_System",
+      "description": "A notebook-driven recommender that suggests online courses based on a learner's interests and history.",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "tags": ["python", "recommender", "notebook"]
+    },
+    {
+      "name": "Framefind",
+      "url": "https://github.com/satyamsen7/Framefind",
+      "description": "A Python tool for finding and extracting matching frames from video or image sources.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["python", "cv", "search"]
+    },
+    {
+      "name": "contentflow-ai",
+      "url": "https://github.com/satyamsen7/contentflow-ai",
+      "description": "A JavaScript pipeline for automating AI-assisted content generation and publishing.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["ai", "automation", "nodejs"]
+    },
+    {
+      "name": "API-Fallback-Router-Go",
+      "url": "https://github.com/satyamsen7/API-Fallback-Router-Go",
+      "description": "A Go service that routes API requests to fallback endpoints when a primary provider fails.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "tags": ["go", "api", "resilience"]
+    }
+  ],
   "links": {
     "instagram": "https://instagram.com/satyam_sen_7",
     "github": "https://github.com/satyamsen7",
