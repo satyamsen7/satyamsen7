@@ -95,9 +95,15 @@ export async function buildHeaderCard({ config, root }, theme) {
 </linearGradient>
 </defs>`;
 
-  const roleY = noiseY + noiseRows * cell + 36;
-  const textBody = `<text x="${panelX}" y="${roleY}" class="mono" font-size="20" fill="${theme.text}">${escapeRole(config.role)}</text>
-<text x="${panelX}" y="${roleY + 30}" class="mono" font-size="16" fill="${theme.textSecondary}">${escapeRole(config.location)}</text>`;
+  const roleY = noiseY + noiseRows * cell + 32;
+  const roleFontSize = 20;
+  const roleMaxChars = Math.floor(panelW / (roleFontSize * 0.6));
+  const roleLines = wrapText(config.role, roleMaxChars);
+  const roleBody = roleLines
+    .map((line, i) => `<text x="${panelX}" y="${roleY + i * 26}" class="mono" font-size="${roleFontSize}" fill="${theme.text}">${escapeRole(line)}</text>`)
+    .join('');
+  const locationY = roleY + roleLines.length * 26 + 6;
+  const textBody = `${roleBody}<text x="${panelX}" y="${locationY}" class="mono" font-size="16" fill="${theme.textSecondary}">${escapeRole(config.location)}</text>`;
 
   const popCss = popAnimation('nb', nameCols, DURATION, { buildStart: 4, buildWindow: 50, holdEnd: 92, clearEnd: 98 });
   const sweepCss = `@keyframes sweepMove{0%,60%{transform:translateX(0)}78%{transform:translateX(${nameW + sweepW}px)}100%{transform:translateX(${nameW + sweepW}px)}}.sweep{animation:sweepMove ${DURATION}s infinite}`;
@@ -121,4 +127,21 @@ export async function buildHeaderCard({ config, root }, theme) {
 
 function escapeRole(str) {
   return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function wrapText(text, maxChars) {
+  const words = text.split(' ');
+  const lines = [];
+  let current = '';
+  words.forEach((word) => {
+    const candidate = current ? `${current} ${word}` : word;
+    if (candidate.length > maxChars && current) {
+      lines.push(current);
+      current = word;
+    } else {
+      current = candidate;
+    }
+  });
+  if (current) lines.push(current);
+  return lines;
 }

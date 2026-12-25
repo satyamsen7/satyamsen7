@@ -3,7 +3,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
-    <img alt="Satyam — Full stack developer building scalable, practical web apps" src="profile/cards/header-light.svg" width="100%">
+    <img alt="Satyam — Full stack developer building scalable, practical web apps, AI automation and Agentic workflow" src="profile/cards/header-light.svg" width="100%">
   </picture>
 
   <picture>

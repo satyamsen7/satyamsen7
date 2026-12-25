@@ -1,14 +1,14 @@
 {
   "username": "satyamsen7",
   "name": "Satyam",
-  "role": "Full stack developer building scalable, practical web apps",
+  "role": "Full stack developer building scalable, practical web apps, AI automation and Agentic workflow",
   "location": "Bhopal, M.P., India",
   "photo": "profile/satyam.png",
   "about": [
     { "message": "Focusing on AI agents and AI automation", "date": "2026-12-26" },
     { "message": "Learning: autonomous systems that run on their own", "date": "2026-12-25" },
-    { "message": "Shipped Online_Course_Recommendation_System", "date": "2026-12-22" },
-    { "message": "Started coding, GitHub account created", "date": "2024-03-21" }
+    { "message": "Joined Relu Consultancy", "date": "2026-05-25" },
+    { "message": "Started Tech Journey - B.Tech CSE", "date": "2022-10-01" }
   ],
   "aboutIsSample": false,
   "stack": [
