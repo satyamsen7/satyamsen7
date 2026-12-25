@@ -25,9 +25,9 @@
     <img alt="GitHub stats: commits, pull requests, issues, stars, repos" src="profile/cards/stats-light.svg" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-    <img alt="Most-used languages" src="profile/cards/languages-light.svg" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/monthly-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/monthly-light.svg">
+    <img alt="Monthly contribution trend" src="profile/cards/monthly-light.svg" width="49%">
   </picture>
 </p>
 

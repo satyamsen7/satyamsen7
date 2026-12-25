@@ -9,7 +9,7 @@ import { buildHeaderCard } from './lib/cards/header.mjs';
 import { buildAboutCard } from './lib/cards/about.mjs';
 import { buildStackCard } from './lib/cards/stack.mjs';
 import { buildStatsCard } from './lib/cards/stats.mjs';
-import { buildLanguagesCard } from './lib/cards/languages.mjs';
+import { buildMonthlyCard } from './lib/cards/monthly.mjs';
 import { buildStreakCard } from './lib/cards/streak.mjs';
 import { buildProjectsHeadingCard, buildProjectCard } from './lib/cards/projects.mjs';
 import { buildLinkCard, LINK_KEYS } from './lib/cards/links.mjs';
@@ -65,7 +65,7 @@ async function main() {
     await writeCard('about', mode, await buildAboutCard(ctx, theme));
     await writeCard('stack', mode, await buildStackCard(ctx, theme));
     await writeCard('stats', mode, await buildStatsCard(ctx, theme));
-    await writeCard('languages', mode, await buildLanguagesCard(ctx, theme));
+    await writeCard('monthly', mode, await buildMonthlyCard(ctx, theme));
     await writeCard('streak', mode, await buildStreakCard(ctx, theme));
     await writeCard('projects-heading', mode, await buildProjectsHeadingCard(ctx, theme));
 
@@ -117,7 +117,7 @@ ${picture('stack', `${config.name} — tech stack`)}
 
 <p>
 ${picture('stats', 'GitHub stats: commits, pull requests, issues, stars, repos', 49)}
-${picture('languages', 'Most-used languages', 49)}
+${picture('monthly', 'Monthly contribution trend', 49)}
 </p>
 
 ${picture('streak', 'Contribution streak and yearly activity')}
