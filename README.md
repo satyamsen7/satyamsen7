@@ -44,34 +44,34 @@
   </picture>
 
 <p>
-<a href="https://github.com/satyamsen7">
+<a href="https://github.com/satyamsen7/Crowdfunding-Platform">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
-    <img alt="cinematic-portfolio project card" src="profile/cards/project-1-light.svg" width="49%">
+    <img alt="Crowdfunding-Platform project card" src="profile/cards/project-1-light.svg" width="49%">
   </picture>
 </a>
-<a href="https://github.com/satyamsen7">
+<a href="https://github.com/satyamsen7/WishCraft_SMS">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
-    <img alt="mern-commerce project card" src="profile/cards/project-2-light.svg" width="49%">
+    <img alt="WishCraft_SMS project card" src="profile/cards/project-2-light.svg" width="49%">
   </picture>
 </a>
 </p>
 <p>
-<a href="https://github.com/satyamsen7">
+<a href="https://github.com/satyamsen7/WishCraft_whatsapp">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
-    <img alt="pg-row-level-lab project card" src="profile/cards/project-3-light.svg" width="49%">
+    <img alt="WishCraft_whatsapp project card" src="profile/cards/project-3-light.svg" width="49%">
   </picture>
 </a>
-<a href="https://github.com/satyamsen7">
+<a href="https://github.com/satyamsen7/FREE-Email-Verifaction-By-OTP">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
-    <img alt="cli-toolbox project card" src="profile/cards/project-4-light.svg" width="49%">
+    <img alt="FREE-Email-Verifaction-By-OTP project card" src="profile/cards/project-4-light.svg" width="49%">
   </picture>
 </a>
 </p>

@@ -18,7 +18,7 @@ const config = JSON.parse(await readFile(path.join(__dirname, 'config.json'), 'u
 const username = config.username;
 
 const QUERY = /* GraphQL */ `
-  query ($login: String!) {
+  query ($login: String!, $prQuery: String!, $issueQuery: String!) {
     user(login: $login) {
       login
       name
@@ -40,7 +40,7 @@ const QUERY = /* GraphQL */ `
         ownerAffiliations: OWNER
         isFork: false
         privacy: PUBLIC
-        orderBy: { field: STARGAZER_COUNT, direction: DESC }
+        orderBy: { field: STARGAZERS, direction: DESC }
       ) {
         totalCount
         nodes {

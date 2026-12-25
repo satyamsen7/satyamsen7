@@ -53,7 +53,10 @@ async function main() {
 
   await mkdir(CARDS_DIR, { recursive: true });
 
-  const ctx = { config, data, root: ROOT };
+  // config.projects, if filled in, overrides the auto-picked pinned/top repos below —
+  // config.json is meant to stay the one file you edit later.
+  const projects = config.projects && config.projects.length ? config.projects : data.topRepos;
+  const ctx = { config, data: { ...data, topRepos: projects }, root: ROOT };
 
   for (const mode of MODES) {
     const theme = getTheme(config, mode);
